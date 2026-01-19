@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quizz Développement Web</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  
+</head>
+
+<body>
+
+<header>
+    <h1><i class="fa fa-question-circle"></i> Quizz Développement Web</h1>
+</header>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <a href="index.html"><i class="fa fa-home"></i> Accueil</a>
+        <a href="parcours.html"><i class="fa fa-graduation-cap"></i> Parcours</a>
+        <a href="competences.html"><i class="fa fa-code"></i> Compétences</a>
+        <a href="stages.html"><i class="fa fa-briefcase"></i> Stages</a>
+        <a href="evenements.html"><i class="fa fa-calendar"></i> Événements</a>
+        <a href="matieres.html"><i class="fa fa-book"></i> Matières</a>
+        <a href="passions.html"><i class="fa fa-heart"></i> Passions</a>
+        <a href="quizz.html"><i class="fa fa-question-circle"></i> Quizz</a>
+        <a href="contact.html"><i class="fa fa-envelope"></i> Contact</a>
+        <a href="temoignage.html"><i class="fa fa-university"></i> IIT</a>
+    </aside>
+
+    <main class="content">
+        <section class="parcours">
+
+            <form id="quizzForm">
+
+                <div class="quizz-question">
+                    <h3>1. Quel langage est utilisé pour le style d'une page web ?</h3>
+                    <div class="choices-container">
+                        <label><input type="radio" name="q1" value="HTML"> HTML</label>
+                        <label><input type="radio" name="q1" value="CSS"> CSS</label>
+                        <label><input type="radio" name="q1" value="JavaScript"> JavaScript</label>
+                    </div>
+                </div>
+
+                <div class="quizz-question">
+                    <h3>2. Quel langage est utilisé pour la logique côté client sur un site web ?</h3>
+                    <div class="choices-container">
+                        <label><input type="radio" name="q2" value="HTML"> HTML</label>
+                        <label><input type="radio" name="q2" value="CSS"> CSS</label>
+                        <label><input type="radio" name="q2" value="JavaScript"> JavaScript</label>
+                    </div>
+                </div>
+
+                <div class="quizz-question">
+                    <h3>3. Quel framework frontend est basé sur JavaScript ?</h3>
+                    <div class="choices-container">
+                        <label><input type="radio" name="q3" value="React"> React</label>
+                        <label><input type="radio" name="q3" value="Laravel"> Laravel</label>
+                        <label><input type="radio" name="q3" value="Django"> Django</label>
+                    </div>
+                </div>
+
+                <div class="quizz-question">
+                    <h3>4. Quelle technologie est utilisée pour les bases de données NoSQL ?</h3>
+                    <div class="choices-container">
+                        <label><input type="radio" name="q4" value="MongoDB"> MongoDB</label>
+                        <label><input type="radio" name="q4" value="MySQL"> MySQL</label>
+                        <label><input type="radio" name="q4" value="PostgreSQL"> PostgreSQL</label>
+                    </div>
+                </div>
+
+                <div class="quizz-question">
+                    <h3>5. Quel langage est côté serveur pour le projet MERN ?</h3>
+                    <div class="choices-container">
+                        <label><input type="radio" name="q5" value="PHP"> PHP</label>
+                        <label><input type="radio" name="q5" value="Node.js"> Node.js</label>
+                        <label><input type="radio" name="q5" value="Python"> Python</label>
+                    </div>
+                </div>
+
+                <div class="quizz-question">
+                    <h3>6. Quelle balise HTML est utilisée pour un lien ?</h3>
+                    <div class="choices-container">
+                        <label><input type="radio" name="q6" value="a"> &lt;a&gt;</label>
+                        <label><input type="radio" name="q6" value="p"> &lt;p&gt;</label>
+                        <label><input type="radio" name="q6" value="div"> &lt;div&gt;</label>
+                    </div>
+                </div>
+
+                <div class="quizz-question">
+                    <h3>7. Quelle propriété CSS change la couleur du texte ?</h3>
+                    <div class="choices-container">
+                        <label><input type="radio" name="q7" value="background-color"> background-color</label>
+                        <label><input type="radio" name="q7" value="color"> color</label>
+                        <label><input type="radio" name="q7" value="font-size"> font-size</label>
+                    </div>
+                </div>
+
+                <div class="quizz-question">
+                    <h3>8. Quelle méthode HTTP est utilisée pour envoyer des données vers le serveur ?</h3>
+                    <div class="choices-container">
+                        <label><input type="radio" name="q8" value="GET"> GET</label>
+                        <label><input type="radio" name="q8" value="POST"> POST</label>
+                        <label><input type="radio" name="q8" value="DELETE"> DELETE</label>
+                    </div>
+                </div>
+
+                <div class="quizz-question">
+                    <h3>9. Quel outil est utilisé pour le versioning de code ?</h3>
+                    <div class="choices-container">
+                        <label><input type="radio" name="q9" value="GitHub"> GitHub</label>
+                        <label><input type="radio" name="q9" value="WordPress"> WordPress</label>
+                        <label><input type="radio" name="q9" value="Photoshop"> Photoshop</label>
+                    </div>
+                </div>
+
+                <div class="quizz-question">
+                    <h3>10. Quel framework CSS est utilisé pour créer des interfaces modernes rapidement ?</h3>
+                    <div class="choices-container">
+                        <label><input type="radio" name="q10" value="Bootstrap"> Bootstrap</label>
+                        <label><input type="radio" name="q10" value="React"> React</label>
+                        <label><input type="radio" name="q10" value="Node.js"> Node.js</label>
+                    </div>
+                </div>
+
+                <button type="button" onclick="verifierQuizz()">Valider le Quizz</button>
+
+            </form>
+
+            <div id="result" class="quizz-result"></div>
+
+        </section>
+    </main>
+
+</div>
+
+<footer>
+  <p>© 2026 - Bilel Yaich</p>
+  <p><i class="fa fa-envelope"></i> Email : bilel@example.com</p>
+  <p><i class="fa fa-phone"></i> Téléphone : +216 12 345 678</p>
+</footer>
+<script>
+    function verifierQuizz() {
+        const reponsesCorrectes = {
+            q1: "CSS",
+            q2: "JavaScript",
+            q3: "React",
+            q4: "MongoDB",
+            q5: "Node.js",
+            q6: "a",
+            q7: "color",
+            q8: "POST",
+            q9: "GitHub",
+            q10: "Bootstrap"
+        };
+
+        let score = 0;
+        let details = "<h3>Résultat du Quizz :</h3><ul>";
+
+        for (let i = 1; i <= 10; i++) {
+            const q = "q" + i;
+            const reponse = document.querySelector(`input[name=${q}]:checked`);
+            if (reponse) {
+                if (reponse.value === reponsesCorrectes[q]) {
+                    score++;
+                    details += `<li>Question ${i} : Correct ✅</li>`;
+                } else {
+                    details += `<li>Question ${i} : Incorrect ❌ (Réponse correcte : ${reponsesCorrectes[q]})</li>`;
+                }
+            } else {
+                details += `<li>Question ${i} : Non répondu ❌ (Réponse correcte : ${reponsesCorrectes[q]})</li>`;
+            }
+        }
+
+        details += `</ul><p><strong>Score total : ${score}/10</strong></p>`;
+        document.getElementById("result").innerHTML = details;
+    }
+</script>
+
+</body>
+</html>
