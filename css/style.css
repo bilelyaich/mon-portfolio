@@ -11,7 +11,6 @@ body {
   background-color: #1e1e2f;
   padding: 15px 40px;
   color: white;
-  
 }
 
 .nav-left {
@@ -28,8 +27,6 @@ body {
 .logo {
   font-weight: bold;
 }
-
-
 
 .nav-menu li a {
   text-decoration: none;
@@ -55,9 +52,6 @@ body {
   font-size: 14px;
   color: #ccc;
 }
-
-
-
 
 .container {
   display: flex;
@@ -99,7 +93,6 @@ body {
   background: #516ba5;
   color: white;
   transform: translateX(8px);
-  box-shadow: 0 4px 12px rgba(81, 107, 165, 0.4);
 }
 
 .sidebar a:hover i {
@@ -256,28 +249,28 @@ footer {
 }
 
 .nav-right {
-    display: flex;
-    align-items: center;
-    gap: 10px; 
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .user-info {
-    display: flex;
-    flex-direction: column; 
-    text-align: right;
+  display: flex;
+  flex-direction: column;
+  text-align: right;
 }
 
 .profile-pic {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 2px solid #00c3ff;
-    transition: transform 0.3s;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #00c3ff;
+  transition: transform 0.3s;
 }
 
 .profile-pic:hover {
-    transform: scale(1.1);
+  transform: scale(1.1);
 }
 .stats-top {
   display: grid;
@@ -294,12 +287,13 @@ footer {
   padding: 20px;
   border-radius: 12px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-  transition: transform 0.3s, box-shadow 0.3s;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
 }
 
 .stat-box:hover {
   transform: translateY(-5px);
-  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
 }
 
 .stat-box i {
