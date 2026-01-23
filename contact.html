@@ -12,13 +12,16 @@
     <style>
         form {
             max-width: 600px;
+
             margin: 0 auto;
+
         }
 
         label {
+            font-weight: bold;
             display: block;
             margin-top: 15px;
-            font-weight: bold;
+
         }
 
         input[type="text"],
@@ -62,72 +65,85 @@
 
 <body>
 
-<header>
-    <h1><i class="fa fa-envelope"></i> Contactez-moi</h1>
-</header>
+    <nav class="navbar">
+        <div class="nav-left">
+            <i class="fas fa-envelope"></i>
+            Contactez-moi
+        </div>
 
-<div class="container">
+        <div class="nav-right">
+            <div class="user-info">
+                <span class="name">Bilel Yaich</span>
+                <span class="role">Développeur Full Stack JS</span>
+            </div>
+            <img src="images/users.jpg" alt="Photo de Bilel" class="profile-pic">
+        </div>
+    </nav>
 
-    <aside class="sidebar">
-        <a href="index.html"><i class="fa fa-home"></i> Accueil</a>
-        <a href="parcours.html"><i class="fa fa-graduation-cap"></i> Parcours</a>
-        <a href="competences.html"><i class="fa fa-code"></i> Compétences</a>
-        <a href="stages.html"><i class="fa fa-briefcase"></i> Stages</a>
-        <a href="evenements.html"><i class="fa fa-calendar"></i> Événements</a>
-        <a href="matieres.html"><i class="fa fa-book"></i> Matières</a>
-        <a href="passions.html"><i class="fa fa-heart"></i> Passions</a>
-        <a href="quizz.html"><i class="fa fa-question-circle"></i> Quizz</a>
-        <a href="contact.html"><i class="fa fa-envelope"></i> Contact</a>
-        <a href="temoignage.html"><i class="fa fa-university"></i> IIT</a>
-    </aside>
 
-    <main class="content">
-        <section class="parcours">
+    <div class="container">
 
-            <form id="contactForm" onsubmit="envoyerEmail(event)">
-                <label for="nom">Nom :</label>
-                <input type="text" id="nom" name="nom" required>
+        <aside class="sidebar">
+            <a href="index.html"><i class="fa fa-home"></i> Accueil</a>
+            <a href="parcours.html"><i class="fa fa-graduation-cap"></i> Parcours</a>
+            <a href="competences.html"><i class="fa fa-code"></i> Compétences</a>
+            <a href="stages.html"><i class="fa fa-briefcase"></i> Stages</a>
+            <a href="evenements.html"><i class="fa fa-calendar"></i> Événements</a>
+            <a href="matieres.html"><i class="fa fa-book"></i> Matières</a>
+            <a href="passions.html"><i class="fa fa-heart"></i> Passions</a>
+            <a href="quizz.html"><i class="fa fa-question-circle"></i> Quizz</a>
+            <a href="contact.html"><i class="fa fa-envelope"></i> Contact</a>
+            <a href="temoignage.html"><i class="fa fa-university"></i> IIT</a>
+        </aside>
 
-                <label for="email">Email :</label>
-                <input type="email" id="email" name="email" required>
+        <main class="content">
+            <section class="parcours">
 
-                <label for="sujet">Sujet :</label>
-                <input type="text" id="sujet" name="sujet" required>
+                <form id="contactForm" onsubmit="envoyerEmail(event)">
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom" required>
 
-                <label for="message">Message :</label>
-                <textarea id="message" name="message" rows="6" required></textarea>
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" required>
 
-                <button type="submit">Envoyer</button>
+                    <label for="sujet">Sujet :</label>
+                    <input type="text" id="sujet" name="sujet" required>
 
-                <div id="successMessage" class="success-message" style="display:none;">
-                    Votre message a été envoyé avec succès !
-                </div>
-            </form>
+                    <label for="message">Message :</label>
+                    <textarea id="message" name="message" required></textarea>
 
-        </section>
-    </main>
+                    <button type="submit">Envoyer</button>
 
-</div>
+                    <div id="successMessage" class="success-message" style="display:none;">
+                        Votre message a été envoyé avec succès !
+                    </div>
+                </form>
 
-<footer>
-  <p>© 2026 - Bilel Yaich</p>
-  <p><i class="fa fa-envelope"></i> Email : bilel@example.com</p>
-  <p><i class="fa fa-phone"></i> Téléphone : +216 12 345 678</p>
-</footer>
+            </section>
+        </main>
 
-<script>
-    function envoyerEmail(event) {
-        event.preventDefault();
+    </div>
 
-        const nom = document.getElementById('nom').value;
-        const email = document.getElementById('email').value;
-        const sujet = document.getElementById('sujet').value;
-        const message = document.getElementById('message').value;
+    <footer>
+        <p>© 2026 - Bilel Yaich</p>
+        <p><i class="fa fa-envelope"></i> Email : bilel@example.com</p>
+        <p><i class="fa fa-phone"></i> Téléphone : +216 12 345 678</p>
+    </footer>
 
-        document.getElementById('successMessage').style.display = 'block';
+    <script>
+        function envoyerEmail(event) {
+            event.preventDefault();
 
-    }
-</script>
+            const nom = document.getElementById('nom').value;
+            const email = document.getElementById('email').value;
+            const sujet = document.getElementById('sujet').value;
+            const message = document.getElementById('message').value;
+
+            document.getElementById('successMessage').style.display = 'block';
+
+        }
+    </script>
 
 </body>
+
 </html>

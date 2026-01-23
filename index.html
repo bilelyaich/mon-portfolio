@@ -1,90 +1,127 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <title>Accueil</title>
 
   <link rel="stylesheet" href="css/style.css">
 
-  <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
 
-<header>
-  <h1><i class="fa fa-user"></i> Mon Site Personnel</h1>
-</header>
+  <nav class="navbar">
+    <div class="nav-left">
+      <i class="fa fa-user"></i>
+      <span class="logo">Mon Portfolio</span>
+    </div>
 
-<div class="container">
-
-  <nav class="sidebar">
-    <a href="index.html"><i class="fa fa-home"></i> Accueil</a>
-    <a href="parcours.html"><i class="fa fa-graduation-cap"></i> Parcours</a>
-    <a href="competences.html"><i class="fa fa-code"></i> Compétences</a>
-    <a href="stages.html"><i class="fa fa-briefcase"></i> Stages</a>
-    <a href="evenements.html"><i class="fa fa-calendar"></i> Événements</a>
-    <a href="matieres.html"><i class="fa fa-book"></i> Matières</a>
-    <a href="passions.html"><i class="fa fa-heart"></i> Passions</a>
-    <a href="quizz.html"><i class="fa fa-question-circle"></i> Quizz</a>
-    <a href="contact.html"><i class="fa fa-envelope"></i> Contact</a>
-    <a href="temoignage.html"><i class="fa fa-university"></i> IIT</a>
+    <div class="nav-right">
+      <div class="user-info">
+        <span class="name">Bilel Yaich</span>
+        <span class="role">Développeur Full Stack JS</span>
+      </div>
+      <img src="images/users.jpg" alt="Photo de Bilel" class="profile-pic">
+    </div>
   </nav>
 
-  <main class="content">
+  <div class="container">
 
-  <h2>Tableau de bord</h2>
+    <nav class="sidebar">
+      <a href="index.html"><i class="fa fa-home"></i> Accueil</a>
+      <a href="parcours.html"><i class="fa fa-graduation-cap"></i> Parcours</a>
+      <a href="competences.html"><i class="fa fa-code"></i> Compétences</a>
+      <a href="stages.html"><i class="fa fa-briefcase"></i> Stages</a>
+      <a href="evenements.html"><i class="fa fa-calendar"></i> Événements</a>
+      <a href="matieres.html"><i class="fa fa-book"></i> Matières</a>
+      <a href="passions.html"><i class="fa fa-heart"></i> Passions</a>
+      <a href="quizz.html"><i class="fa fa-question-circle"></i> Quizz</a>
+      <a href="contact.html"><i class="fa fa-envelope"></i> Contact</a>
+      <a href="temoignage.html"><i class="fa fa-university"></i> IIT</a>
+    </nav>
 
-  <div class="dashboard">
+    <main class="content">
 
-    <div class="card">
-      <i class="fa fa-user"></i>
-      <h3>Profil</h3>
-      <p>Étudiant en informatique passionné par le développement web.</p>
-    </div>
+      <div class="stats-top">
+        <div class="stat-box">
+          <i class="fa fa-folder-open"></i>
+          <div>
+            <p class="stat-number">12</p>
+            <p class="stat-label">Projets Réalisés</p>
+          </div>
+        </div>
+        <div class="stat-box">
+          <i class="fa fa-briefcase"></i>
+          <div>
+            <p class="stat-number">3</p>
+            <p class="stat-label">Stages</p>
+          </div>
+        </div>
+        <div class="stat-box">
+          <i class="fa fa-book"></i>
+          <div>
+            <p class="stat-number">25</p>
+            <p class="stat-label">Matières Étudiées</p>
+          </div>
+        </div>
+        <div class="stat-box">
+          <i class="fa fa-star"></i>
+          <div>
+            <p class="stat-number">15</p>
+            <p class="stat-label">Compétences</p>
+          </div>
+        </div>
+      </div>
 
-    <div class="card">
-      <i class="fa fa-graduation-cap"></i>
-      <h3>Parcours</h3>
-      <p>Formations et études académiques suivies.</p>
-    </div>
 
-    <div class="card">
-      <i class="fa fa-code"></i>
-      <h3>Compétences</h3>
-      <p>HTML, CSS, JavaScript, bases de données.</p>
-    </div>
 
-    <div class="card">
-      <i class="fa fa-briefcase"></i>
-      <h3>Stages</h3>
-      <p>Expériences professionnelles et stages réalisés.</p>
-    </div>
+      <div class="dashboard">
+        <div class="card">
+          <i class="fa fa-user"></i>
+          <h3>Profil</h3>
+          <p>Étudiant en informatique passionné par le développement web.</p>
+        </div>
+        <div class="card">
+          <i class="fa fa-graduation-cap"></i>
+          <h3>Parcours</h3>
+          <p>Formations et études académiques suivies.</p>
+        </div>
+        <div class="card">
+          <i class="fa fa-code"></i>
+          <h3>Compétences</h3>
+          <p>HTML, CSS, JavaScript, React, Node.js, SQL, MongoDB.</p>
+        </div>
+        <div class="card">
+          <i class="fa fa-briefcase"></i>
+          <h3>Stages</h3>
+          <p>Expériences professionnelles et stages réalisés.</p>
+        </div>
+        <div class="card">
+          <i class="fa fa-question-circle"></i>
+          <h3>Quizz</h3>
+          <p>Tester vos connaissances en informatique.</p>
+        </div>
+        <div class="card">
+          <i class="fa fa-envelope"></i>
+          <h3>Contact</h3>
+          <p>Me contacter facilement.</p>
+        </div>
+      </div>
 
-    <div class="card">
-      <i class="fa fa-question-circle"></i>
-      <h3>Quizz</h3>
-      <p>Tester vos connaissances en informatique.</p>
-    </div>
+    </main>
 
-    <div class="card">
-      <i class="fa fa-envelope"></i>
-      <h3>Contact</h3>
-      <p>Me contacter facilement.</p>
-    </div>
+
 
   </div>
 
-</main>
-
-
-</div>
-
-<footer>
-  <p>© 2026 - Bilel Yaich</p>
-  <p><i class="fa fa-envelope"></i> Email : bilel@example.com</p>
-  <p><i class="fa fa-phone"></i> Téléphone : +216 12 345 678</p>
-</footer>
+  <footer>
+    <p>© 2026 - Bilel Yaich</p>
+    <p><i class="fa fa-envelope"></i> Email : bilel@example.com</p>
+    <p><i class="fa fa-phone"></i> Téléphone : +216 12 345 678</p>
+  </footer>
 
 </body>
+
 </html>

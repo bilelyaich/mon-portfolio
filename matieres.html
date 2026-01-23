@@ -10,93 +10,108 @@
 
 <body>
 
-<header>
-    <h1><i class="fa fa-book"></i> Matières Étudiées et Projets Réalisés</h1>
-</header>
+    <nav class="navbar">
+        <div class="nav-left">
+            <i class="fas fa-book-open"></i>
+            Matières Étudiées et Projets Réalisés
+        </div>
 
-<div class="container">
+       
+ <div class="nav-right">
+      <div class="user-info">
+        <span class="name">Bilel Yaich</span>
+        <span class="role">Développeur Full Stack JS</span>
+      </div>
+      <img src="images/users.jpg" alt="Photo de Bilel" class="profile-pic">
+    </div>
 
-    <aside class="sidebar">
-        <a href="index.html"><i class="fa fa-home"></i> Accueil</a>
-        <a href="parcours.html"><i class="fa fa-graduation-cap"></i> Parcours</a>
-        <a href="competences.html"><i class="fa fa-code"></i> Compétences</a>
-        <a href="stages.html"><i class="fa fa-briefcase"></i> Stages</a>
-        <a href="evenements.html"><i class="fa fa-calendar"></i> Événements</a>
-        <a href="matieres.html"><i class="fa fa-book"></i> Matières</a>
-        <a href="passions.html"><i class="fa fa-heart"></i> Passions</a>
-        <a href="quizz.html"><i class="fa fa-question-circle"></i> Quizz</a>
-        <a href="contact.html"><i class="fa fa-envelope"></i> Contact</a>
-        <a href="temoignage.html"><i class="fa fa-university"></i> IIT</a>
-    </aside>
 
-    <main class="content">
-        <section class="parcours">
+    </nav>
 
-            <div class="formation">
-                <h2><i class="fa fa-desktop"></i> Application de gestion des devis</h2>
-                <p class="specialite">Développement d’une application web complète pour la gestion des devis</p>
-                <ul>
-                    <li>Création, modification et suivi des devis</li>
-                    <li>Migration du module desktop vers une solution web</li>
-                    <li>Technologies utilisées : React.js, Node.js, MySQL</li>
-                </ul>
-            </div>
+    <div class="container">
 
-            <div class="formation">
-                <h2><i class="fa fa-shopping-cart"></i> Application e-commerce - Projet 1</h2>
-                <p class="specialite">Création d'une plateforme de vente en ligne avec interface moderne</p>
-                <ul>
-                    <li>Gestion du panier et des produits</li>
-                    <li>Technologies utilisées : React.js, Express.js, Node.js, MongoDB</li>
-                </ul>
-            </div>
+        <aside class="sidebar">
+            <a href="index.html"><i class="fa fa-home"></i> Accueil</a>
+            <a href="parcours.html"><i class="fa fa-graduation-cap"></i> Parcours</a>
+            <a href="competences.html"><i class="fa fa-code"></i> Compétences</a>
+            <a href="stages.html"><i class="fa fa-briefcase"></i> Stages</a>
+            <a href="evenements.html"><i class="fa fa-calendar"></i> Événements</a>
+            <a href="matieres.html"><i class="fa fa-book"></i> Matières</a>
+            <a href="passions.html"><i class="fa fa-heart"></i> Passions</a>
+            <a href="quizz.html"><i class="fa fa-question-circle"></i> Quizz</a>
+            <a href="contact.html"><i class="fa fa-envelope"></i> Contact</a>
+            <a href="temoignage.html"><i class="fa fa-university"></i> IIT</a>
+        </aside>
 
-            <div class="formation">
-                <h2><i class="fa fa-tasks"></i> Application de gestion des missions</h2>
-                <p class="specialite">Solution web pour le suivi des missions attribuées aux employés</p>
-                <ul>
-                    <li>Suivi des missions et validation</li>
-                    <li>Technologies utilisées : React.js, Redux, Redux Thunk, Node.js, PostgreSQL</li>
-                </ul>
-            </div>
+        <main class="content">
+            <section id="subjects-projects" class="dashboard">
 
-            <div class="formation">
-                <h2><i class="fa fa-globe"></i> Site e-commerce en PHP</h2>
-                <p class="specialite">Création d’une plateforme e-commerce complète</p>
-                <ul>
-                    <li>Gestion des produits, panier d’achat et traitement des commandes</li>
-                    <li>Technologies utilisées : PHP, MySQL, Bootstrap</li>
-                </ul>
-            </div>
+                <div class="card">
+                    <h3>Application de gestion des devis</h3>
+                    <p>Développement d’une application web complète pour la gestion des devis</p>
+                    <ul>
+                        <li>Création, modification et suivi des devis</li>
+                        <li>Migration du module desktop vers une solution web</li>
+                        <li>Technologies : React.js, Node.js, MySQL</li>
+                    </ul>
+                </div>
 
-            <div class="formation">
-                <h2><i class="fa fa-lock"></i> Système d'authentification complet</h2>
-                <p class="specialite">Mise en place d’un système sécurisé pour utilisateurs</p>
-                <ul>
-                    <li>Technologies utilisées : React.js, Node.js, Express.js, MongoDB, Mail trap</li>
-                </ul>
-            </div>
+                <div class="card">
+                    <h3>Application e-commerce - Projet 1</h3>
+                    <p>Création d'une plateforme de vente en ligne avec interface moderne</p>
+                    <ul>
+                        <li>Gestion du panier et des produits</li>
+                        <li>Technologies : React.js, Express.js, Node.js, MongoDB</li>
+                    </ul>
+                </div>
 
-            <div class="formation">
-                <h2><i class="fa fa-server"></i> Application de gestion des immobilisations (MERN)</h2>
-                <p class="specialite">Développement d’une application web complète pour gérer les immobilisations d’une entreprise</p>
-                <ul>
-                    <li>Création, modification et suivi des immobilisations</li>
-                    <li>Gestion des catégories, des utilisateurs et des rapports</li>
-                    <li>Technologies utilisées : React.js, Node.js, Express.js, MongoDB</li>
-                </ul>
-            </div>
+                <div class="card">
+                    <h3>Application de gestion des missions</h3>
+                    <p>Solution web pour le suivi des missions attribuées aux employés</p>
+                    <ul>
+                        <li>Suivi des missions et validation</li>
+                        <li>Technologies : React.js, Redux, Redux Thunk, Node.js, PostgreSQL</li>
+                    </ul>
+                </div>
 
-        </section>
-    </main>
+                <div class="card">
+                    <h3>Site e-commerce en PHP</h3>
+                    <p>Création d’une plateforme e-commerce complète</p>
+                    <ul>
+                        <li>Gestion des produits, panier et commandes</li>
+                        <li>Technologies : PHP, MySQL, Bootstrap</li>
+                    </ul>
+                </div>
 
-</div>
+                <div class="card">
+                    <h3>Système d'authentification complet</h3>
+                    <p>Mise en place d’un système sécurisé pour utilisateurs</p>
+                    <ul>
+                        <li>Technologies : React.js, Node.js, Express.js, MongoDB, Mail trap</li>
+                    </ul>
+                </div>
 
-<footer>
-  <p>© 2026 - Bilel Yaich</p>
-  <p><i class="fa fa-envelope"></i> Email : bilel@example.com</p>
-  <p><i class="fa fa-phone"></i> Téléphone : +216 12 345 678</p>
-</footer>
+                <div class="card">
+                    <h3>Application de gestion des immobilisations (MERN)</h3>
+                    <p>Développement d’une application web complète pour gérer les immobilisations d’une entreprise</p>
+                    <ul>
+                        <li>Création, modification et suivi des immobilisations</li>
+                        <li>Gestion des catégories, utilisateurs et rapports</li>
+                        <li>Technologies : React.js, Node.js, Express.js, MongoDB</li>
+                    </ul>
+                </div>
+
+            </section>
+        </main>
+
+    </div>
+
+    <footer>
+        <p>© 2026 - Bilel Yaich</p>
+        <p><i class="fa fa-envelope"></i> Email : bilel@example.com</p>
+        <p><i class="fa fa-phone"></i> Téléphone : +216 12 345 678</p>
+    </footer>
 
 </body>
+
 </html>
